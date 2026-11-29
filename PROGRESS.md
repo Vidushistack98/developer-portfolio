@@ -5,8 +5,8 @@
 - [x] Python If-Else
 - [x] Arithmetic Operators
 - [x] Python (Basic) Skill Test attempted
-- [ ] Download certificate
-- [ ] Upload certificate to CSE103 repository
+- [x] Download certificate
+- [x] Upload certificate to CSE103 repository
 
 ## LeetCode
 - [x] Two Sum (Python3)
