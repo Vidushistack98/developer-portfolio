@@ -152,11 +152,9 @@ I would like to develop an intelligent food delivery monitoring system that uses
 
 ## 4. Mentorship Plan
 
-**Mentor:** To be identified — CSE faculty mentor.
+**Mentor:** Dr. Rajesh Kumar — CSE Department.
 
-I plan to approach a faculty member or senior student for guidance on programming, project development, specialisation choices and internship preparation.
-
-## 5. Semester Milestones
+I plan to seek guidance from Dr. Rajesh Kumar regarding programming, project development, specialisation choices and internship preparation.
 
 | Semester | Expected Milestone |
 |---|---|
