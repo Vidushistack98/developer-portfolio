@@ -48,3 +48,27 @@ An ongoing project exploring temperature monitoring for food delivery using an E
 ---
 
 *Learning, building, experimenting, and improving one project at a time.*
+
+## Screenshots
+
+### GitHub & LinkedIn Profiles
+- ![GitHub Profile](Screenshots/Screenshot%202026-12-04%20003424.png)
+- ![LinkedIn Profile](Screenshots/Screenshot%202026-12-04%20003448.png)
+
+### REST API & JSON Processing
+- ![API JSON Processing with jq](Screenshots/Screenshot%202026-12-04%20000424.png)
+- ![API Directory and Git Commit](Screenshots/Screenshot%202026-12-04%20000444.png)
+
+### Portfolio & Roadmap Setup
+- ![Learning Roadmap Formatting](Screenshots/Screenshot%202026-12-04%20001731.png)
+- ![Learning Roadmap Cleanup and Portfolio Folder](Screenshots/Screenshot%202026-12-04%20001741.png)
+- ![Portfolio Capture](Screenshots/Screenshot%202026-12-04%20003019.png)
+
+### System Info, Shell Scripts & Linux Checks
+- ![Ubuntu CPU Info](Screenshots/Screenshot%202026-11-30%20114337.png)
+- ![Ubuntu Memory, Block Devices, and Kernel](Screenshots/Screenshot%202026-11-30%20114624.png)
+- ![Ubuntu Screenshot Selection](Screenshots/Screenshot%202026-11-30%20170011.png)
+- ![Windows System Diagnostics](Screenshots/Screenshot%202026-12-03%20231211.png)
+- ![ShellScripts Directory and Script Setup](Screenshots/Screenshot%202026-12-03%20234926.png)
+- ![sysinfo.sh Contents](Screenshots/Screenshot%202026-12-03%20234935.png)
+- ![ShellScripts Check](Screenshots/Screenshot%202026-12-03%20234943.png)
