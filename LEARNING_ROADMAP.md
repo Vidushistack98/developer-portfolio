@@ -1,172 +1,422 @@
-# My Six-Semester Learning Roadmap
-**Degree:** B.Tech CSE (Artificial Intelligence & Machine Learning)  
-**University:** K.R. Mangalam University  
-**Batch:** 2026–2030
+﻿# My B.Tech CSE (AI & ML) Learning Roadmap
 
-## 1. Starting Point Assessment
+
+
+**Degree:** B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)  
+
+**University:** K.R. Mangalam University  
+
+**Batch:** 2026-2030  
+
+**Specialisation Interest:** Data Science and Artificial Intelligence / Machine Learning
+
+
+
+---
+
+
+
+## 1. My Starting Point
+
+
+
+I am a first-year Computer Science student building my foundations in programming, web development, mathematics, electronics and computer systems.
+
+
 
 | Skill | Current Level | Proficiency |
+
 |---|---:|---|
+
 | Python | 2 | Beginner |
-| Linux / Bash | 1 | No prior knowledge |
-| Git / GitHub | 2 | Beginner |
-| DSA | 1 | No prior knowledge |
-| Databases | 1 | No prior knowledge |
-| Web Development | 2 | Beginner |
 
-**Primary Specialisation: Track B — Data Science & AI/ML**
+| HTML and CSS | 2 | Beginner |
 
-I chose this specialisation because it aligns with my degree and my interest in Python, mathematics, data analysis and artificial intelligence.
+| JavaScript | 1 | Beginner |
+
+| Git and GitHub | 2 | Beginner |
+
+| Linux and Bash | 1 | Learning |
+
+| APIs and JSON | 2 | Beginner |
+
+| Data Structures and Algorithms | 1 | Learning |
+
+| Databases | 1 | Beginner |
+
+
+
+**My learning direction:** Data Science and AI/ML, supported by strong programming and software development fundamentals.
+
+
 
 ## 2. Semester-wise Roadmap
 
-### Semester 1 — Foundations (Current)
 
-**University Subjects:**
-- Programming for Problem Solving (Python)
-- Mathematics: Probability, Statistics and Linear Algebra
-- Basics of Electronics & Digital Logic Design
-- CS Fundamentals & Career Pathways
-- Web Development I (HTML, CSS and JavaScript)
 
-**Learning Goals:**
-- Strengthen Python fundamentals and problem-solving.
-- Learn basic Linux commands, Git and GitHub.
-- Understand HTML, CSS and JavaScript.
-- Build a foundation in mathematics and digital logic.
+### Semester 1 â€” Foundations (2026-27)
 
-**Projects and Achievements:**
-- CSE103 Lab Portfolio
-- Personal GitHub profile and README
-- JavaScript Quiz Game
-- Responsive Portfolio Website
-- HackerRank Python Basic Certificate
 
-**Monthly Targets:**
-1. December: Solve 10–15 Python problems.
-2. January: Learn Python OOP and build a small Python project.
-3. February: Begin learning NumPy and Pandas.
 
-**Learning Platforms:** HackerRank, LeetCode and freeCodeCamp.
+**University subjects:**
 
-**Weekly Commitment:** 2–3 hours of self-study beyond university labs.
+\- Programming for Problem Solving (Python)
 
-### Semester 2 — Core Computer Science
+\- Probability, Statistics and Linear Algebra
 
-**Learning Goals:**
-- Learn arrays, linked lists, stacks, queues and trees.
-- Improve Python OOP and learn C++ basics.
-- Develop problem-solving skills through DSA.
+\- Basic Electronics and Digital Logic Design
+
+\- CS Fundamentals and Career Pathways
+
+\- Web Development I (HTML, CSS and JavaScript)
+
+
+
+**Learning goals:**
+
+\- Strengthen Python fundamentals and problem-solving.
+
+\- Practise Git, GitHub and basic command-line operations.
+
+\- Understand HTML, CSS and JavaScript.
+
+\- Learn basic Linux concepts and shell scripting.
+
+\- Build a foundation in mathematics and digital logic.
+
+
+
+**Projects and practical work:**
+
+\- Developer Portfolio and CSE103 Lab Repository.
+
+\- HangryHub food delivery website.
+
+\- Smart Food Delivery Bag using ESP32 and temperature sensing.
+
+\- ESP8266-based Digital Combination Lock.
+
+\- API integration using GitHub API and JSONPlaceholder.
+
+\- Python JSON processing and JQ extraction.
+
+
+
+**Targets:**
+
+\- Practise Python regularly.
+
+\- Improve confidence with HTML, CSS and JavaScript.
+
+\- Document projects properly on GitHub.
+
+\- Complete the portfolio and resume.
+
+
+
+### Semester 2 â€” Core Programming and DSA (2027)
+
+
+
+**Learning goals:**
+
+\- Learn arrays, linked lists, stacks, queues and trees.
+
+\- Improve object-oriented programming.
+
+\- Strengthen problem-solving with Python or C++.
+
+\- Practise basic algorithms and complexity analysis.
+
+
 
 **Projects:**
-- DSA Implementation Repository with at least five data structures.
-- Small Python application using OOP.
+
+\- Data Structures Implementation Repository.
+
+\- Small Python application using OOP.
+
+
 
 **Targets:**
-- Solve 50 LeetCode Easy problems.
-- Become comfortable with Python classes and objects.
-- Maintain properly documented GitHub repositories.
 
-**Platforms:** LeetCode, GeeksforGeeks and HackerRank.
+\- Practise beginner-level coding problems.
 
-### Semester 3 — Intermediate Development
+\- Learn debugging and code organisation.
 
-**Learning Goals:**
-- Learn SQL, MySQL, joins and indexes.
-- Improve HTML, CSS and JavaScript.
-- Study Database Management Systems, Computer Networks and Operating Systems.
+\- Maintain clean GitHub repositories.
+
+
+
+### Semester 3 â€” Databases and Computer Science (2027-28)
+
+
+
+**Learning goals:**
+
+\- Learn SQL and relational database concepts.
+
+\- Understand joins, keys and indexing.
+
+\- Study operating systems and computer networks.
+
+\- Improve JavaScript and backend fundamentals.
+
+
 
 **Project:**
-- Student Record Management System using Python and MySQL.
+
+\- Student Record Management System using Python and SQL.
+
+
 
 **Targets:**
-- Complete a database-based project.
-- Practise SQL queries.
-- Complete freeCodeCamp Responsive Web Design certification.
 
-**Certification Goal:** Google IT Support Professional Certificate (if suitable and accessible).
+\- Complete a database-backed project.
 
-### Semester 4 — Intermediate to Advanced
+\- Practise SQL queries.
 
-**Learning Goals:**
-- Learn Flask or Django.
-- Understand REST APIs and backend development.
-- Study Design and Analysis of Algorithms and Software Engineering.
-- Explore cloud computing fundamentals.
+\- Learn how applications communicate with databases.
+
+
+
+### Semester 4 â€” Backend and Application Development (2028)
+
+
+
+**Learning goals:**
+
+\- Explore Flask or Django.
+
+\- Understand REST APIs and backend development.
+
+\- Learn software engineering principles.
+
+\- Explore cloud computing fundamentals.
+
+
 
 **Project:**
-- Task Manager Application using Flask, SQLite, HTML and CSS.
+
+\- Task Manager Application using Python, Flask and SQLite.
+
+
 
 **Targets:**
-- Build and document a full-stack mini-project.
-- Apply for beginner-level internships.
-- Practise 30 LeetCode Medium problems.
 
-**Certification Goal:** AWS Cloud Practitioner Essentials.
+\- Build and document a complete application.
 
-### Semester 5 — Specialisation: Data Science & AI/ML
+\- Learn testing and debugging.
 
-**Chosen Track: Track B — Data Science & AI/ML**
+\- Explore internship opportunities.
 
-**Learning Goals:**
-- Learn NumPy and Pandas.
-- Explore Matplotlib and data visualisation.
-- Learn Scikit-learn and machine learning fundamentals.
-- Practise using Jupyter Notebook.
-- Explore Kaggle datasets and competitions.
 
-**Personal Projects:**
-1. Student Performance Analysis using Python, Pandas and visualisation.
-2. Personalised Recommendation System using basic machine learning.
+
+### Semester 5 â€” Data Science Foundations (2028-29)
+
+
+
+**Learning goals:**
+
+\- Learn NumPy and Pandas.
+
+\- Practise Matplotlib data visualisation.
+
+\- Work with Jupyter Notebook.
+
+\- Understand data cleaning and exploratory data analysis.
+
+\- Explore basic statistics for data science.
+
+
+
+**Projects:**
+
+\- Student Performance Analysis.
+
+\- Exploratory Data Analysis of a public dataset.
+
+
 
 **Targets:**
-- Complete two documented specialisation projects.
-- Publish projects on GitHub.
-- Apply for a summer internship.
-- Build a portfolio focused on Data Science and AI/ML.
 
-**Certification Goal:** Explore an appropriate machine learning certification or course.
+\- Publish documented data analysis projects.
 
-### Semester 6 — Industry Readiness
+\- Practise working with real datasets.
 
-**Learning Goals:**
-- Strengthen machine learning and practical development skills.
-- Improve interview preparation and problem-solving.
-- Work on a major capstone project.
+\- Participate in beginner-friendly coding challenges.
 
-**Major Project:**
-- Develop an AI/ML-based application with a team of 3–4 students under faculty or industry mentorship.
 
-**Career Preparation:**
-- Prepare a professional resume.
-- Maintain at least five strong pinned GitHub repositories.
-- Improve LinkedIn profile and professional networking.
-- Practise technical and HR interviews.
-- Apply for placement and off-campus opportunities.
 
-**Final Goal:** Graduate with a strong technical portfolio, practical project experience and readiness for entry-level opportunities in software development, Data Science or AI/ML.
+### Semester 6 â€” Machine Learning (2029)
 
-## 3. Personal Project Idea
 
-I would like to develop an intelligent food delivery monitoring system that uses sensors and data analysis to monitor food temperature during delivery. This project would combine my interest in hardware, programming, IoT and AI/ML.
 
-## 4. Mentorship Plan
+**Learning goals:**
 
-**Mentor:** Dr. Rajesh Kumar — CSE Department.
+\- Understand supervised and unsupervised learning.
 
-I plan to seek guidance from Dr. Rajesh Kumar regarding programming, project development, specialisation choices and internship preparation.
+\- Learn Scikit-learn.
+
+\- Study model evaluation and feature engineering.
+
+\- Explore neural network fundamentals.
+
+
+
+**Projects:**
+
+\- Basic prediction model using a public dataset.
+
+\- Recommendation system using introductory machine learning.
+
+
+
+**Targets:**
+
+\- Complete practical ML projects.
+
+\- Learn to explain model results.
+
+\- Explore research papers and Kaggle projects.
+
+
+
+### Semester 7 â€” Advanced AI/ML and Specialisation (2029-30)
+
+
+
+**Learning goals:**
+
+\- Explore deep learning fundamentals.
+
+\- Study neural networks and model optimisation.
+
+\- Explore computer vision or natural language processing.
+
+\- Improve deployment and software development skills.
+
+
+
+**Project:**
+
+\- Develop a larger AI/ML application addressing a practical problem.
+
+
+
+**Targets:**
+
+\- Collaborate on a substantial project.
+
+\- Build a stronger technical portfolio.
+
+\- Prepare for technical interviews and placements.
+
+
+
+### Semester 8 â€” Capstone and Career Preparation (2030)
+
+
+
+**Learning goals:**
+
+\- Complete the final-year project.
+
+\- Improve technical communication and documentation.
+
+\- Prepare for software development and AI/ML roles.
+
+\- Strengthen interview and problem-solving skills.
+
+
+
+**Career preparation:**
+
+\- Maintain an updated resume.
+
+\- Maintain strong, documented GitHub repositories.
+
+\- Improve LinkedIn profile.
+
+\- Practise technical and HR interviews.
+
+\- Apply for suitable graduate opportunities.
+
+
+
+**Final goal:** Graduate with strong programming fundamentals, practical project experience and a portfolio demonstrating my growth in Computer Science and AI/ML.
+
+
+
+## 3. Long-term Project Interests
+
+
+
+I am particularly interested in combining software, hardware and intelligent systems.
+
+
+
+One example is an intelligent food delivery monitoring system that uses sensors to monitor food temperature during delivery. This connects my interests in IoT, programming, electronics and future data-driven applications.
+
+
+
+## 4. Learning Resources
+
+
+
+\- HackerRank â€” Python and programming practice.
+
+\- LeetCode â€” Data Structures and Algorithms.
+
+\- freeCodeCamp â€” Web development.
+
+\- Kaggle â€” Data science datasets and practice.
+
+\- Official Python documentation â€” Python fundamentals.
+
+\- GitHub Skills â€” Git and GitHub practice.
+
+
+
+## 5. Progress Review
+
+
+
+I will review this roadmap at the end of every semester.
+
+
 
 | Semester | Expected Milestone |
+
 |---|---|
-| 1 | Python certificate, GitHub portfolio and foundational projects |
-| 2 | DSA repository and 50 LeetCode Easy problems |
+
+| 1 | Foundational projects and personal portfolio |
+
+| 2 | DSA practice and OOP project |
+
 | 3 | SQL skills and database project |
-| 4 | Full-stack project and first internship applications |
-| 5 | Two AI/ML projects and internship experience |
-| 6 | Major capstone, professional portfolio and placement preparation |
 
-## 6. Review and Commitment
+| 4 | Backend application |
 
-I understand that this roadmap is flexible and may change as I gain experience and discover new interests. I will review my progress at the end of every semester, update my GitHub repositories and adjust my learning goals accordingly.
+| 5 | Data analysis projects |
 
-**My commitment:** To consistently improve my technical skills, build practical projects and develop a strong foundation for a career in Computer Science and Artificial Intelligence.
+| 6 | Machine learning projects |
+
+| 7 | Advanced AI/ML project |
+
+| 8 | Final-year capstone and career preparation |
+
+
+
+## 6. Commitment
+
+
+
+This roadmap is flexible and may change as I gain experience and discover new interests.
+
+
+
+My commitment is to keep learning, practise consistently, build practical projects and document my progress throughout my B.Tech journey.
+
+
+
