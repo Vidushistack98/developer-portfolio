@@ -13,61 +13,63 @@
             padding: 0;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #faf8f3;
+            background: #faf8f3;
             color: #333;
             line-height: 1.7;
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
         }
 
         header {
-            background-color: #e8eee5;
-            padding: 30px;
-            border-radius: 12px;
-            margin-bottom: 30px;
+            background: #e8eee5;
+            padding: 55px 40px;
+            border-radius: 18px;
+            margin: 25px 0;
         }
 
-        h1 {
+        header h1 {
             color: #385943;
-            font-size: 32px;
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 12px;
+        }
+
+        header p {
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        nav a {
+            color: #385943;
+            font-weight: bold;
         }
 
         h2 {
-            color: #52765b;
-            margin-top: 30px;
-            margin-bottom: 12px;
+            color: #385943;
+            margin: 45px 0 18px;
             border-bottom: 2px solid #d9e4d6;
-            padding-bottom: 6px;
+            padding-bottom: 8px;
         }
 
         h3 {
             color: #385943;
-            margin-bottom: 8px;
-        }
-
-        p {
             margin-bottom: 10px;
         }
 
-        .badge {
-            display: inline-block;
-            background-color: #52765b;
-            color: white;
-            padding: 5px 12px;
-            border-radius: 20px;
-            margin: 5px 3px;
-            font-size: 13px;
-        }
-
-        .card {
-            background-color: white;
-            border: 1px solid #dce5d9;
-            border-radius: 10px;
-            padding: 20px;
-            margin: 15px 0;
+        p {
+            margin-bottom: 12px;
         }
 
         a {
@@ -79,211 +81,326 @@
             text-decoration: underline;
         }
 
+        .badge {
+            display: inline-block;
+            background: #52765b;
+            color: white;
+            padding: 6px 13px;
+            border-radius: 20px;
+            margin: 5px 4px 5px 0;
+            font-size: 13px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #dce5d9;
+            border-radius: 14px;
+            padding: 23px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        .status {
+            color: #777;
+            font-size: 13px;
+            font-style: italic;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
+            background: white;
             margin-top: 15px;
         }
 
         th {
-            background-color: #52765b;
+            background: #52765b;
             color: white;
-            padding: 10px;
             text-align: left;
         }
 
-        td {
-            padding: 10px;
+        th, td {
+            padding: 13px;
             border-bottom: 1px solid #ddd;
+        }
+
+        .contact-box {
+            background: #e8eee5;
+            padding: 25px;
+            border-radius: 14px;
+            margin-top: 20px;
         }
 
         footer {
             text-align: center;
-            margin-top: 40px;
-            padding: 20px;
+            margin-top: 55px;
+            padding: 25px;
             color: #777;
             border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            header {
+                padding: 35px 22px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 13px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <header>
+    <header id="home">
         <h1>Hi, I'm Vidushi Choudhary!</h1>
 
         <p>
             B.Tech CSE (AI & ML) Student |
             K.R. Mangalam University |
-            Batch 2026–2030
+            2026-2030
         </p>
 
         <p>
-            <span class="badge">Python</span>
-            <span class="badge">HTML</span>
-            <span class="badge">CSS</span>
-            <span class="badge">JavaScript</span>
-            <span class="badge">Git & GitHub</span>
-            <span class="badge">AI & ML Learner</span>
+            Exploring technology through code, creativity
+            and hands-on projects.
         </p>
+
+        <span class="badge">Python</span>
+        <span class="badge">HTML & CSS</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Git & GitHub</span>
+        <span class="badge">IoT</span>
+        <span class="badge">AI/ML Learner</span>
     </header>
 
-    <h2>About Me</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <p>
-        I am a first-year Computer Science Engineering student
-        specialising in Artificial Intelligence and Machine Learning.
-        I enjoy exploring programming, web development and
-        technology through practical projects.
-    </p>
-
-    <p>
-        I am currently strengthening my Python and web development
-        skills while building a foundation in computer science.
-        My goal is to develop practical applications and explore
-        the fields of Data Science and AI/ML.
-    </p>
-
-    <h2>Featured Projects</h2>
-
-    <div class="card">
-        <h3>CSE103 Lab — GitHub Collaboration & API Interaction</h3>
+    <section id="about">
+        <h2>About Me</h2>
 
         <p>
-            A collection of lab work involving Python, Git,
-            GitHub collaboration, API interaction, JSON and
-            Postman testing.
+            I am a first-year Computer Science Engineering student
+            specialising in Artificial Intelligence and Machine Learning
+            at K.R. Mangalam University.
         </p>
-
-        <p><strong>Technologies:</strong> Python, Git, GitHub, Postman, JSON</p>
-
-        <a href="https://github.com/Vidushistack98/cse103-lab-LAB3">
-            View Project on GitHub →
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>JavaScript Quiz Game</h3>
 
         <p>
-            A beginner-friendly quiz game built using JavaScript.
-            It uses questions, user input, score tracking and
-            basic programming logic.
+            I enjoy exploring programming, web development,
+            electronics and technology through practical projects.
+            I am currently strengthening my Python and web development
+            skills while building a foundation in computer science.
         </p>
+    </section>
 
-        <p><strong>Technologies:</strong> HTML, JavaScript</p>
+    <section id="projects">
+        <h2>Featured Projects</h2>
 
-        <a href="https://github.com/Vidushistack98/JavaScript-Quiz-Game">
-            View Project on GitHub →
-        </a>
-    </div>
+        <div class="project-grid">
 
-    <div class="card">
-        <h3>Responsive Portfolio Website</h3>
+            <div class="card">
+                <h3>HangryHub</h3>
+                <p>
+                    A food delivery website featuring mood-based
+                    food categories, search functionality and
+                    an interactive shopping cart.
+                </p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <a href="https://github.com/Vidushistack98/HangryHub">
+                    View on GitHub →
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Smart Food Delivery Bag</h3>
+                <p>
+                    An IoT prototype exploring food temperature
+                    monitoring, sensor integration and heating
+                    functionality during food delivery.
+                </p>
+                <p><strong>Technologies:</strong> ESP32, Sensors, OLED, Arduino IDE</p>
+                <p class="status">Project status: In progress</p>
+            </div>
+
+            <div class="card">
+                <h3>Digital Combination Lock</h3>
+                <p>
+                    An electronics prototype exploring password
+                    verification using push buttons, LEDs,
+                    microcontroller programming and digital logic.
+                </p>
+                <p><strong>Technologies:</strong> ESP8266, LEDs, Push Buttons</p>
+                <p class="status">Project status: In progress</p>
+            </div>
+
+            <div class="card">
+                <h3>API Integration & JSON Processing</h3>
+                <p>
+                    Retrieved public information using APIs,
+                    processed JSON responses and explored
+                    data extraction using JQ.
+                </p>
+                <p><strong>Technologies:</strong> Python, REST APIs, JSON, JQ</p>
+                <a href="https://github.com/Vidushistack98/developer-portfolio">
+                    View Repository →
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript Quiz Game</h3>
+                <p>
+                    An interactive browser-based quiz game
+                    featuring question handling, answer validation
+                    and score calculation.
+                </p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <a href="https://github.com/Vidushistack98/JavaScript-Quiz-Game">
+                    View on GitHub →
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CSE103 Lab Portfolio</h3>
+                <p>
+                    Practical coursework covering Git workflows,
+                    GitHub collaboration, Python, API interaction
+                    and Postman testing.
+                </p>
+                <p><strong>Technologies:</strong> Python, Git, GitHub, Postman</p>
+                <a href="https://github.com/Vidushistack98/cse103-lab-LAB3">
+                    View on GitHub →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Skills</th>
+            </tr>
+
+            <tr>
+                <td>Programming</td>
+                <td>Python, JavaScript (Beginner)</td>
+            </tr>
+
+            <tr>
+                <td>Web Development</td>
+                <td>HTML5, CSS3</td>
+            </tr>
+
+            <tr>
+                <td>Tools</td>
+                <td>Git, GitHub, VS Code, Postman</td>
+            </tr>
+
+            <tr>
+                <td>Concepts</td>
+                <td>OOP Basics, REST APIs, JSON, File Handling</td>
+            </tr>
+
+            <tr>
+                <td>Electronics</td>
+                <td>Arduino, ESP8266, ESP32, Digital Logic</td>
+            </tr>
+
+            <tr>
+                <td>Currently Learning</td>
+                <td>DSA, Data Science, AI and Machine Learning</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="roadmap">
+        <h2>My Learning Roadmap</h2>
 
         <p>
-            A personal website created to practise HTML and CSS
-            and present my work and learning progress.
+            I am following an eight-semester learning roadmap
+            throughout my B.Tech degree, focusing on programming,
+            software development, data science and AI/ML.
         </p>
-
-        <p><strong>Technologies:</strong> HTML, CSS</p>
-
-        <a href="https://github.com/Vidushistack98/WD-Assignment-3">
-            View Project on GitHub →
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>Smart Food Delivery Bag</h3>
 
         <p>
-            An ongoing IoT project exploring temperature
-            monitoring for food delivery using sensors,
-            an ESP8266 and a web interface.
+            <a href="LEARNING_ROADMAP.md">
+                Explore My Learning Roadmap →
+            </a>
         </p>
+    </section>
 
-        <p><strong>Technologies:</strong> ESP8266, Sensors, HTML, CSS, JavaScript</p>
+    <section>
+        <h2>Resume</h2>
 
-        <p><em>Project status: In progress.</em></p>
-    </div>
+        <div class="card">
+            <p>
+                Interested in my academic background,
+                technical skills and projects?
+            </p>
 
-    <h2>Technical Skills</h2>
+            <a href="Portfolio/Documents/Resume_V1.pdf" target="_blank">
+                View My Resume →
+            </a>
+        </div>
+    </section>
 
-    <table>
-        <tr>
-            <th>Category</th>
-            <th>Skills</th>
-        </tr>
+    <section id="contact">
+        <h2>Let's Connect</h2>
 
-        <tr>
-            <td>Programming</td>
-            <td>Python, JavaScript basics</td>
-        </tr>
+        <div class="contact-box">
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:geekyvidu@gmail.com">
+                    geekyvidu@gmail.com
+                </a>
+            </p>
 
-        <tr>
-            <td>Web Development</td>
-            <td>HTML, CSS</td>
-        </tr>
+            <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/Vidushistack98">
+                    Vidushistack98
+                </a>
+            </p>
 
-        <tr>
-            <td>Tools</td>
-            <td>Git, GitHub, VS Code, Postman</td>
-        </tr>
-
-        <tr>
-            <td>Concepts</td>
-            <td>Python OOP basics, REST APIs, JSON</td>
-        </tr>
-
-        <tr>
-            <td>Currently Learning</td>
-            <td>DSA, Data Science and AI/ML foundations</td>
-        </tr>
-    </table>
-
-    <h2>Certifications & Learning Progress</h2>
-
-    <div class="card">
-        <p><strong>HackerRank:</strong> Python Basic Certificate — Earned</p>
-        <p><strong>LeetCode:</strong> Two problems solved</p>
-        <p><strong>freeCodeCamp:</strong> Cat Photo App completed</p>
-        <p><strong>freeCodeCamp:</strong> Cafe Menu — First 10 steps completed</p>
-    </div>
-
-    <h2>My Learning Roadmap</h2>
-
-    <p>
-        I am following a six-semester learning roadmap focused
-        on strengthening my computer science foundations and
-        specialising in Data Science and AI/ML.
-    </p>
-
-    <p>
-        <a href="https://github.com/Vidushistack98/developer-portfolio/blob/main/LEARNING_ROADMAP.md">
-            View My Learning Roadmap →
-        </a>
-    </p>
-
-    <h2>Contact & Profiles</h2>
-
-    <p>
-        GitHub:
-        <a href="https://github.com/Vidushistack98">
-            Vidushistack98
-        </a>
-    </p>
-
-    <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/vidushi-choudhary-46a326431/">
-            View LinkedIn Profile
-        </a>
-    </p>
+            <p>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/vidushi-choudhary-46a326431/">
+                    View LinkedIn Profile
+                </a>
+            </p>
+        </div>
+    </section>
 
     <footer>
         Built with HTML & CSS |
         Hosted on GitHub Pages |
-        Updated November 2026
+        Updated December 2026
     </footer>
 
 </body>
